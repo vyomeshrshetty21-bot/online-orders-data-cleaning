@@ -38,4 +38,4 @@ Cleaned and analyzed `online_orders_raw.csv` (18 initial rows → **13 cleaned r
 - Generated chart PNGs
 ```[cite: 1]
 
-<FollowUp label="Want me to generate a clean Python script to reproduce the cleaning and all 4 charts?" query="Generate a complete Python script that reproduces the data cleaning steps and all 4 charts described in my Data Cleaning and Visualization Workflow Google Doc."/>
+
